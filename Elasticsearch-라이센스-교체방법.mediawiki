@@ -11,10 +11,10 @@ comic-collector 에서 사용하는 Elasticsearch는 Trial라이센스를 제공
 <br><br>
 curl -XPUT 'http://<host>:<port>/_license' -d @license.json
 <br><br>
-Elasticsearch의 head를 설치하였다면 Any Request에서도 가능한데
+Elasticsearch의 head를 설치하였다면 Any Request에서도 가능한데 Put으로
+<br><br>
+http://localhost:9200/_license 입력 후 라이센스 파일의 데이터를 긁어서 데이터 창에 입력하여 처리해도 된다.
 <br>
-Put으로 http://localhost:9200/_license 입력 후
-<br>
-라이센스 파일의 데이터를 긁어서 데이터 창에 입력하여 처리해도 된다.(PC에 curl 설정이 잘 안되서...)
-<br>
+(PC에 curl 설정이 잘 안되서...)
+<br><br>
 Get으로 http://localhost:9200/_license/ 를 입력하면 갱신된 내용 확인도 가능하다.
